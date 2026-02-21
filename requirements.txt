@@ -1,0 +1,7 @@
+# Telegram bot API
+pyTelegramBotAPI==4.11.0
+
+# Web server uchun
+Flask==2.3.3
+
+# Threading va sqlite3 Python standard kutubxonalari, alohida o'rnatish shart emas
